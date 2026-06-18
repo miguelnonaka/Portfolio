@@ -1,3 +1,4 @@
+import ProjectCarousel from "../components/ProjectCarousel";
 import { projects } from "../data/projects";
 import styles from "../main/App.module.css";
 
@@ -33,56 +34,105 @@ export default function ProjectsPage() {
 
       <section className={styles.projectPage}>
         <div className={styles.projectList}>
-          {projects.map((project) => (
-            <article className={styles.projectCardLarge} key={project.name}>
-              <div className={styles.projectHeader}>
-                <span>{project.period}</span>
-                <h2>{project.name}</h2>
-              </div>
+          {projects.map((project) => {
+            const repositoryLinks = project.repositoryLinks?.filter(
+              (link) => link.url
+            );
+            const projectImages = project.images?.filter((image) => image.src);
 
-              <div className={styles.projectNarrative}>
-                <div>
-                  <h3>Contexto</h3>
-                  <p>{project.context}</p>
-                </div>
-                <div>
-                  <h3>Problema</h3>
-                  <p>{project.problem}</p>
-                </div>
-                <div>
-                  <h3>Solucao desenvolvida</h3>
-                  <p>{project.solution}</p>
-                </div>
-                <div>
-                  <h3>Minha atuacao</h3>
-                  <p>{project.myRole}</p>
-                </div>
-                <div>
-                  <h3>Resultados</h3>
-                  <p>{project.results}</p>
-                </div>
-              </div>
+            return (
+              <article className={styles.projectCardLarge} key={project.name}>
+                <div className={styles.projectHeader}>
+                  <div>
+                    <span>{project.period}</span>
+                    <h2>{project.name}</h2>
+                  </div>
 
-              <div className={styles.skillGroups}>
-                <div>
-                  <h3>Hard skills</h3>
-                  <div className={styles.tags}>
-                    {project.hardSkills.map((skill) => (
-                      <span key={skill}>{skill}</span>
-                    ))}
+                  {repositoryLinks?.length > 0 && (
+                    <div className={styles.repositoryLinks}>
+                      {repositoryLinks.map((link) => (
+                        <a
+                          href={link.url}
+                          key={link.url}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {link.label}
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                {projectImages?.length > 0 && (
+                  <ProjectCarousel
+                    images={projectImages}
+                    projectName={project.name}
+                  />
+                )}
+
+                <div className={styles.projectNarrative}>
+                  <div>
+                    <h3>Contexto</h3>
+                    <p>{project.context}</p>
+                  </div>
+                  <div>
+                    <h3>Problema</h3>
+                    <p>{project.problem}</p>
+                  </div>
+                  {project.objective && (
+                    <div>
+                      <h3>Objetivo</h3>
+                      <p>{project.objective}</p>
+                    </div>
+                  )}
+                  <div>
+                    <h3>Solucao desenvolvida</h3>
+                    <p>{project.solution}</p>
+                  </div>
+                  {project.methodology && (
+                    <div>
+                      <h3>Metodologia</h3>
+                      <p>{project.methodology}</p>
+                    </div>
+                  )}
+                  {project.technicalChallenges && (
+                    <div>
+                      <h3>Desafios tecnicos</h3>
+                      <p>{project.technicalChallenges}</p>
+                    </div>
+                  )}
+                  <div>
+                    <h3>Minha atuacao</h3>
+                    <p>{project.myRole}</p>
+                  </div>
+                  <div>
+                    <h3>Resultados</h3>
+                    <p>{project.results}</p>
                   </div>
                 </div>
-                <div>
-                  <h3>Soft skills</h3>
-                  <div className={styles.softTags}>
-                    {project.softSkills.map((skill) => (
-                      <span key={skill}>{skill}</span>
-                    ))}
+
+                <div className={styles.skillGroups}>
+                  <div>
+                    <h3>Hard skills</h3>
+                    <div className={styles.tags}>
+                      {project.hardSkills.map((skill) => (
+                        <span key={skill}>{skill}</span>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <h3>Soft skills</h3>
+                    <div className={styles.softTags}>
+                      {project.softSkills.map((skill) => (
+                        <span key={skill}>{skill}</span>
+                      ))}
+                    </div>
                   </div>
                 </div>
-              </div>
-            </article>
-          ))}
+              </article>
+            );
+          })}
         </div>
       </section>
     </main>

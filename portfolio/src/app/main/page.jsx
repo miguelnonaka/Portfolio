@@ -20,6 +20,10 @@ const hardSkills = [
   "Unity 2D/3D",
   "Unreal Engine 4",
   "YOLOv8",
+  "OpenCV",
+  "PyTorch",
+  "CVAT",
+  "Flask",
   "IBM Watson Assistant",
   "Git",
   "APIs REST",
@@ -60,9 +64,6 @@ export default function MainPage() {
         />
         <div className={styles.heroOverlay} />
         <div className={styles.heroContent}>
-          <span className={styles.badge}>
-            Desenvolvimento de Software Multiplataforma - FATEC SJC
-          </span>
           <h1 className={styles.title}>Miguel Tomio Toledo Nonaka</h1>
           <p className={styles.subtitle}>
             Desenvolvedor de software com interesse em web, APIs REST,
@@ -111,32 +112,23 @@ export default function MainPage() {
           <article className={styles.timelineItem}>
             <div className={styles.timelineMarker}>01</div>
             <div className={styles.card}>
-              <span>2025 - 2027 previsto</span>
-              <h3>FATEC Sao Jose dos Campos</h3>
-              <p>Desenvolvimento de Software Multiplataforma.</p>
+              <span>2016 - 2020</span>
+              <h3>Super Geeks</h3>
+              <p>Curso de Game Development, certificado level game dev advanced.</p>
             </div>
           </article>
-
+          
           <article className={styles.timelineItem}>
             <div className={styles.timelineMarker}>02</div>
             <div className={styles.card}>
               <span>2022 - 2024</span>
-              <h3>Colegio Univap</h3>
+              <h3>Colegio Univap - Unidade Centro</h3>
               <p>Ensino Medio Tecnico em Informatica.</p>
             </div>
           </article>
-
+          
           <article className={styles.timelineItem}>
             <div className={styles.timelineMarker}>03</div>
-            <div className={styles.card}>
-              <span>2016 - 2020</span>
-              <h3>Super Geeks</h3>
-              <p>Curso regular, level game dev advanced.</p>
-            </div>
-          </article>
-
-          <article className={styles.timelineItem}>
-            <div className={styles.timelineMarker}>04</div>
             <div className={styles.card}>
               <span>Outubro de 2023 - abril de 2024</span>
               <h3>MISSIM LTDA - Estagio tecnico</h3>
@@ -144,6 +136,15 @@ export default function MainPage() {
                 Programacao e desenvolvimento de software com Unity 3D,
                 codigos POO e linguagem C#.
               </p>
+            </div>
+          </article>
+
+          <article className={styles.timelineItem}>
+            <div className={styles.timelineMarker}>04</div>
+            <div className={styles.card}>
+              <span>2025 - 2027 previsto</span>
+              <h3>FATEC Sao Jose dos Campos</h3>
+              <p>Cursando em Desenvolvimento de Software Multiplataforma.</p>
             </div>
           </article>
 
@@ -227,8 +228,11 @@ export default function MainPage() {
             <h3>Deep Learning with Keras 1 & 2</h3>
             <p>
               Cursos Alura voltados a aprendizado profundo e fundamentos de
-              redes neurais.
+              redes neurais com Keras.
             </p>
+              <a href="https://www.alura.com.br/curso-online-deep-learning-introducao-com-keras?srsltid=AfmBOoqUyXTvDeGQQFbvNO4Io6xqa6yD7iK7ALQIFTTSPk_I">
+              Abrir na Plataforma Alura
+            </a>
           </article>
 
           <article className={styles.card}>
@@ -236,7 +240,7 @@ export default function MainPage() {
             <h3>TCC e projetos de pesquisa</h3>
             <p>
               Reconhecimento de kanjis com Python, YOLOv8 e aplicacao mobile em
-              Kotlin, alem de projetos de visao computacional.
+              Kotlin, alem de projetos de visao computacional com Lixo e Veiculos.
             </p>
           </article>
 
@@ -247,20 +251,6 @@ export default function MainPage() {
               Participacao em projetos multidisciplinares, organizacao de
               sprints e desenvolvimento continuo de jogos e experiencias XR.
             </p>
-          </article>
-
-          <article className={styles.card}>
-            <span>Roteiro</span>
-            <h3>Portfolio academico digital</h3>
-            <p>
-              Documento-base usado para estruturar as secoes deste portfolio.
-            </p>
-            <a
-              href="/documents/roteiro-portfolio-design-digital.pdf"
-              target="_blank"
-            >
-              Abrir PDF
-            </a>
           </article>
         </div>
       </section>

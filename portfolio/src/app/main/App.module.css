@@ -115,11 +115,11 @@
   padding: 0.85rem 1.1rem;
   border-radius: 8px;
   font-weight: 800;
+  
 }
 
 .primaryButton {
   color: #071013;
-  background: #f6f7f2;
 }
 
 .secondaryButton {
@@ -413,12 +413,125 @@
   color: #8ed7e8;
 }
 
+.projectHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
 .projectCardLarge h2 {
   max-width: 900px;
   margin-top: 0.45rem;
   color: #ffffff;
   font-size: clamp(1.8rem, 4vw, 3rem);
   line-height: 1.08;
+}
+
+.repositoryLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.55rem;
+}
+
+.repositoryLinks a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid rgba(142, 215, 232, 0.38);
+  border-radius: 8px;
+  color: #b9eff8;
+  background: rgba(142, 215, 232, 0.08);
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
+.repositoryLinks a:hover {
+  border-color: rgba(142, 215, 232, 0.72);
+  background: rgba(142, 215, 232, 0.16);
+}
+
+.projectCarousel {
+  overflow: hidden;
+  margin-top: 1.35rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.projectCarouselImage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #0b0f12;
+}
+
+.projectCarouselImage img {
+  object-fit: contain;
+}
+
+.carouselControls {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  padding: 0.75rem;
+}
+
+.carouselControls button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  color: #ffffff;
+  background: rgba(9, 12, 14, 0.72);
+  cursor: pointer;
+  font-size: 1.15rem;
+  font-weight: 900;
+  pointer-events: auto;
+}
+
+.carouselControls button:hover {
+  border-color: rgba(142, 215, 232, 0.72);
+  color: #8ed7e8;
+}
+
+.carouselCaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 54px;
+  padding: 0.75rem 0.9rem;
+  color: #cbd2cf;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.carouselDots {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 0.45rem;
+}
+
+.carouselDots button {
+  width: 10px;
+  height: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+  cursor: pointer;
+}
+
+.carouselDots .activeDot {
+  background: #8ed7e8;
 }
 
 .projectNarrative {
@@ -548,6 +661,14 @@
   .calloutBox {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .projectHeader {
+    flex-direction: column;
+  }
+
+  .repositoryLinks {
+    justify-content: flex-start;
   }
 }
 
