@@ -537,19 +537,32 @@
 .projectNarrative {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 0.85rem;
   margin-top: 1.5rem;
 }
 
 .projectNarrative div,
+.projectNarrative section,
+.projectExtraGrid div,
 .skillGroups > div {
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 8px;
-  padding: 1rem;
+  padding: 0.9rem;
   background: rgba(255, 255, 255, 0.04);
 }
 
+.projectNarrative .roleHighlight {
+  grid-column: 1 / -1;
+  border-color: rgba(142, 215, 232, 0.28);
+  background: rgba(142, 215, 232, 0.08);
+}
+
+.projectNarrative .roleHighlight h3 {
+  color: #b9eff8;
+}
+
 .projectNarrative h3,
+.projectExtraGrid h3,
 .skillGroups h3 {
   margin: 0 0 0.55rem;
   color: #f6f7f2;
@@ -559,9 +572,87 @@
   letter-spacing: 0.06em;
 }
 
-.projectNarrative p {
+.projectNarrative p,
+.projectExtraGrid p {
   color: #cbd2cf;
-  line-height: 1.65;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.projectExtraDetails {
+  margin-top: 0.85rem;
+  overflow: hidden;
+  border: 1px solid rgba(142, 215, 232, 0.18);
+  border-radius: 8px;
+  background: rgba(8, 15, 17, 0.64);
+}
+
+.projectExtraDetails summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 44px;
+  padding: 0.8rem 1rem;
+  color: #b9eff8;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  list-style: none;
+}
+
+.projectExtraDetails summary::-webkit-details-marker {
+  display: none;
+}
+
+.projectExtraDetails summary::after {
+  content: "+";
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(142, 215, 232, 0.28);
+  border-radius: 8px;
+  color: #f6f7f2;
+  background: rgba(255, 255, 255, 0.05);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.projectExtraDetails[open] {
+  border-color: rgba(142, 215, 232, 0.34);
+  background: rgba(12, 22, 25, 0.86);
+}
+
+.projectExtraDetails[open] summary {
+  border-bottom: 1px solid rgba(142, 215, 232, 0.14);
+}
+
+.projectExtraDetails[open] summary::after {
+  content: "-";
+}
+
+.projectExtraGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding: 0.9rem;
+}
+
+.projectExtraGrid div {
+  border-color: rgba(142, 215, 232, 0.14);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.projectExtraGrid h3 {
+  color: #f6f7f2;
+}
+
+.projectExtraGrid p {
+  margin: 0;
+  color: #d6dfdc;
 }
 
 .skillGroups {
@@ -653,6 +744,7 @@
   .skillColumns,
   .documentGrid,
   .projectNarrative,
+  .projectExtraGrid,
   .skillGroups,
   .contact {
     grid-template-columns: 1fr;

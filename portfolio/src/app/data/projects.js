@@ -6,8 +6,14 @@ export const projects = [
       "Projeto academico multidisciplinar desenvolvido na FATEC para analisar exportacoes e importacoes do Estado de Sao Paulo entre 2013 e 2023.",
     problem:
       "O principal desafio era transformar uma base historica extensa em informacoes claras para consulta, comparacao e interpretacao visual.",
+    objective:
+      "Desenvolver uma plataforma web para consulta e analise de dados de exportacao e importacao do Estado de Sao Paulo.",
     solution:
       "A equipe organizou os dados em uma plataforma web com visualizacoes graficas, filtros e estrutura pensada para facilitar a leitura dos indicadores.",
+    methodology:
+      "O projeto foi conduzido em sprints, com divisao de tarefas, organizacao de backlog, analise da base de dados e validacao das visualizacoes entregues.",
+    technicalChallenges:
+      "Os desafios tecnicos envolveram tratar uma base historica extensa, organizar filtros de consulta e apresentar indicadores de forma clara para o usuario.",
     myRole:
       "Atuei na organizacao das atividades da sprint, comunicacao entre membros da equipe e apoio na construcao das funcionalidades. Durante o projeto, trabalhei a clareza na comunicacao, a escuta ativa para alinhar diferentes pontos de vista e a responsabilidade na distribuicao de tarefas, mantendo requisitos, prioridades e entregas conectados.",
     hardSkills: ["APIs REST", "Banco de dados", "Visualizacao de dados", "Web"],
@@ -45,8 +51,14 @@ export const projects = [
       "Plataforma integrada para apoiar processos administrativos, comerciais e operacionais de uma empresa de logistica.",
     problem:
       "Os processos estavam separados em diferentes rotinas, o que dificultava acompanhamento, padronizacao e visibilidade operacional.",
+    objective:
+      "Construir um sistema integrado para centralizar rotinas administrativas, comerciais e operacionais da empresa de logistica.",
     solution:
       "A solucao concentrou funcionalidades em uma aplicacao web, conectando areas do fluxo interno e organizando dados importantes para gestao.",
+    methodology:
+      "O desenvolvimento seguiu levantamento de requisitos, modelagem de dados, divisao por sprints, construcao incremental das telas e revisao das entregas.",
+    technicalChallenges:
+      "Os desafios foram integrar diferentes areas do processo, manter consistencia entre dados e telas e adaptar funcionalidades conforme os requisitos evoluiam.",
     myRole:
       "Participei do levantamento e entendimento de requisitos, desenvolvimento de telas e funcionalidades, alem de colaborar na divisao das tarefas e revisao das entregas da equipe. Esse processo exigiu adaptabilidade para lidar com mudancas, comunicacao objetiva para traduzir necessidades do cliente em tarefas tecnicas e colaboracao constante para manter o grupo alinhado.",
     hardSkills: ["React", "APIs", "MySQL", "Modelagem de dados"],
@@ -84,8 +96,14 @@ export const projects = [
       "Sistema para controle de horas, registro de atividades e acompanhamento interno de apontamentos da GSW Solucoes Integradas.",
     problem:
       "A empresa precisava de uma forma mais rastreavel e organizada para registrar horas, consultar historicos e apoiar a gestao das atividades.",
+    objective:
+      "Criar uma aplicacao para registro de horas, acompanhamento de atividades e consulta de historicos de apontamentos.",
     solution:
       "A plataforma foi estruturada para registrar apontamentos, organizar usuarios e permitir consultas mais claras sobre tempo dedicado a cada atividade.",
+    methodology:
+      "O projeto foi organizado com backlog, sprints, divisao de responsabilidades, desenvolvimento de funcionalidades e validacao dos fluxos principais.",
+    technicalChallenges:
+      "Os desafios envolveram garantir rastreabilidade dos registros, organizar permissoes de usuario e validar consultas historicas de forma confiavel.",
     myRole:
       "Atuei com foco em organizacao do fluxo de trabalho, apoio ao time durante as sprints, desenvolvimento de funcionalidades e validacao do comportamento esperado. A experiencia exigiu lideranca situacional, comunicacao frequente para remover duvidas, acompanhamento de prazos e responsabilidade para manter a qualidade das entregas.",
     hardSkills: ["Aplicacao web", "Banco relacional", "Scrum", "Gestao de tarefas"],
@@ -155,7 +173,14 @@ export const projects = [
         url: "https://github.com/vitor-kohls/Car-Traffic-Counter",
       },
     ],
-    images: [],
+    images: [{
+      src: "/assets/IMG-20260617-WA0015.jpg",
+      alt:"Tela do CVAT na rotulação manual das imagens"
+      },
+      {
+      src: "/assets/IMG-20260617-WA0016.jpg",
+      alt:"Demonstração da aplicação rodando e suas informações do que esta acontecendo"
+      }],
     results:
       "O Travia contribuiu para minha evolucao em inteligencia artificial aplicada, visao computacional, preparacao de dados e validacao de modelos, reforcando a importancia de precisao, organizacao dos processos e revisao constante dos dados usados no treinamento.",
   },
@@ -240,6 +265,9 @@ export const projects = [
       {
         label: "Repositorio",
         url: "https://github.com/JuliaHayashi/App-Kanji_TCC-2024",
+      },{
+        label: "Banner TCC",
+        url: "/documents/MODELO BANNER INIC E FEIRA TÉCNICA.pptx.pdf",
       },
     ],
     images: [{
@@ -255,33 +283,5 @@ export const projects = [
     ],
     results:
       "O projeto resultou em uma proposta de aplicativo educacional para tornar o estudo de kanjis mais dinamico, permitindo o reconhecimento por camera ou imagem e oferecendo suporte a pratica da escrita. A experiencia ampliou meus conhecimentos em desenvolvimento mobile, construcao de datasets, treinamento de modelos, OCR e integracao de recursos de inteligencia artificial em aplicacoes reais.",
-  },
-  {
-    name: "Jogos e Experiencias XR",
-    period: "2016 - atual",
-    context:
-      "Projetos desenvolvidos em Unity 2D/3D e Unreal Engine, incluindo visual novel, Bomberman online, jogos de plataforma, FPS, realidade virtual e realidade aumentada.",
-    problem:
-      "Criar jogos e experiencias imersivas exige controlar mecanicas, fisica, estados de jogo, interacao, interface e desempenho.",
-    solution:
-      "Os projetos foram construidos com C#, POO e engines de jogos, explorando prototipacao, gameplay, computacao grafica e recursos interativos.",
-    myRole:
-      "Atuei na programacao de mecanicas, testes, ajustes de interacao e organizacao da logica dos sistemas, buscando equilibrar funcionamento tecnico e experiencia do usuario. Esses projetos desenvolveram criatividade, autonomia, paciencia para iterar prototipos e atencao ao feedback durante testes de jogabilidade.",
-    hardSkills: ["Unity 2D/3D", "C#", "Unreal Engine 4", "AR/VR"],
-    softSkills: [
-      "Criatividade",
-      "Resolucao de problemas",
-      "Atencao a experiencia do usuario",
-      "Autonomia",
-    ],
-    repositoryLinks: [
-      {
-        label: "Repositorio",
-        url: "",
-      },
-    ],
-    images: [],
-    results:
-      "Esses projetos ampliaram minha experiencia com sistemas interativos, POO, computacao grafica e desenvolvimento orientado a experiencia, alem de reforcar minha forma de resolver problemas de maneira experimental e iterativa.",
-  },
+  }
 ];
