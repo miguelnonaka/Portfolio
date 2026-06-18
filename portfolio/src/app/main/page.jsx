@@ -55,13 +55,6 @@ export default function MainPage() {
       </nav>
 
       <section className={styles.hero} id="inicio">
-        <Image
-          src="/assets/hero-technology.png"
-          alt=""
-          fill
-          priority
-          className={styles.heroImage}
-        />
         <div className={styles.heroOverlay} />
         <div className={styles.heroContent}>
           <h1 className={styles.title}>Miguel Tomio Toledo Nonaka</h1>
