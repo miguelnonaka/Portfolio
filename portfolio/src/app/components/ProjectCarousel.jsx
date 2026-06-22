@@ -47,7 +47,7 @@ export default function ProjectCarousel({ images, projectName }) {
             <button
               type="button"
               onClick={showNextImage}
-              aria-label="Proxima imagem"
+              aria-label="Próxima imagem"
             >
               &gt;
             </button>

@@ -4,16 +4,16 @@ import styles from "../main/App.module.css";
 
 export const metadata = {
   title: "Projetos | Miguel Nonaka",
-  description: "Projetos academicos e tecnicos de Miguel Nonaka",
+  description: "Projetos acadêmicos e técnicos de Miguel Nonaka",
 };
 
 export default function ProjectsPage() {
   return (
     <main className={styles.home}>
-      <nav className={styles.nav} aria-label="Navegacao principal">
+      <nav className={styles.nav} aria-label="Navegação principal">
         <a href="/main#inicio">Miguel Nonaka</a>
         <div>
-          <a href="/main">Inicio</a>
+          <a href="/main">Início</a>
           <a href="/main#habilidades">Habilidades</a>
           <a href="/main#documentos">Documentos</a>
           <a href="/main#contato">Contato</a>
@@ -25,8 +25,8 @@ export default function ProjectsPage() {
           <span>Projetos</span>
           <h1>Projetos</h1>
           <p>
-            Cada projeto abaixo apresenta descricao, problema, objetivo,
-            solucao, tecnologias, resultados e minha atuacao na entrega.
+            Cada projeto abaixo apresenta descrição, problema, objetivo,
+            solução, tecnologias, resultados e minha atuação na entrega.
           </p>
         </div>
       </section>
@@ -72,12 +72,12 @@ export default function ProjectsPage() {
 
                 <div className={styles.projectNarrative}>
                   <section className={styles.roleHighlight}>
-                    <h3>Minha atuacao</h3>
+                    <h3>Minha atuação</h3>
                     <p>{project.myRole}</p>
                   </section>
 
                   <div>
-                    <h3>Descricao</h3>
+                    <h3>Descrição</h3>
                     <p>{project.context}</p>
                   </div>
                   <div>
@@ -85,7 +85,7 @@ export default function ProjectsPage() {
                     <p>{project.problem}</p>
                   </div>
                   <div>
-                    <h3>Solucao desenvolvida</h3>
+                    <h3>Solução desenvolvida</h3>
                     <p>{project.solution}</p>
                   </div>
                   <div>
@@ -114,7 +114,7 @@ export default function ProjectsPage() {
                       )}
                       {project.technicalChallenges && (
                         <div>
-                          <h3>Desafios tecnicos</h3>
+                          <h3>Desafios técnicos</h3>
                           <p>{project.technicalChallenges}</p>
                         </div>
                       )}

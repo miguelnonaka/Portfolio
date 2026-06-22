@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Miguel Nonaka | Portfolio",
-  description: "Portfolio academico e profissional",
+  title: "Miguel Nonaka | Portfólio",
+  description: "Portfólio acadêmico e profissional",
 };
 
 export default function RootLayout({ children }) {
