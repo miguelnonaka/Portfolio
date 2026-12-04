@@ -174,6 +174,14 @@ export const projects = [
       },
     ],
     images: [{
+      src: "/assets/dashboard4.jpg",
+      alt: "Dashboard com dados reais de temperatura e umidade enviados pelo datalogger ESP32"
+      },
+      {
+      src: "/assets/login4.jpg",
+      alt: "Tela de login da plataforma Data Panic"
+      },
+      {
       src: "/assets/datalogger4.jpg",
       alt: "Datalogger ESP32 montado na placa da Tecsus/Fatec com sensor DHT22"
       },
