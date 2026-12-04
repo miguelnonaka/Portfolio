@@ -135,6 +135,56 @@ export const projects = [
       "O projeto reforçou minha capacidade de trabalhar com um problema real, organizar prioridades e transformar requisitos em funcionalidades usáveis, mantendo uma postura colaborativa e orientada a resultado.",
   },
   {
+    name: "Data Panic - Monitoramento e Alertas de Desastres Naturais",
+    period: "FATEC 2026 - 2º semestre",
+    context:
+      "Plataforma desenvolvida para a Tecsus em parceria com a FATEC, voltada às Defesas Civis municipais, para monitorar estações meteorológicas e emitir alertas sobre enchentes, deslizamentos e outros eventos extremos.",
+    problem:
+      "Informações meteorológicas fragmentadas e a falta de históricos consolidados dificultavam identificar riscos a tempo e apoiar a tomada de decisão. Além disso, a Tecsus precisava de uma solução para disputar licitações públicas nesse mercado.",
+    objective:
+      "Centralizar os dados de várias estações meteorológicas, detectar condições fora dos limites configurados e oferecer gestão de licitações, contratos, usuários, auditoria, dados abertos e relatórios.",
+    solution:
+      "Arquitetura distribuída em que o datalogger ESP32 publica a telemetria via MQTT em um broker Mosquitto; um serviço de ingestão grava o payload original em leituras brutas imutáveis e um serviço de tratamento processa os dados em lotes. O backend em NestJS com Prisma e PostgreSQL/PostGIS alimenta um frontend em Next.js, com alertas em tempo real via Socket.IO, dados abertos no padrão e-PING e relatórios em CSV e PDF.",
+    methodology:
+      "O projeto seguiu Scrum em três sprints, com backlog no Jira, commits padronizados, pull requests aprovados por dois desenvolvedores e pipeline de CI integrada à rastreabilidade de requisitos. As responsabilidades de DevOps foram divididas entre os membros, e os ambientes de banco (desenvolvimento, testes, pré-release e produção) seguiram uma política documentada.",
+    technicalChallenges:
+      "O maior desafio foi garantir que nenhuma leitura se perdesse entre a estação e o banco: buffer local no datalogger, deduplicação de reenvios, leituras brutas append-only e reprocessamento quando o banco fica indisponível. Também foi preciso validar faixas físicas das leituras, testar a ingestão sob carga e escrever o firmware em C com ESP-IDF lidando com quedas de Wi-Fi e com as limitações reais da placa.",
+    myRole:
+      "Atuei como desenvolvedor e fiquei responsável pela frente de Banco de Dados no DevOps da equipe, escrevendo a política de banco do projeto. Desenvolvi o firmware do datalogger ESP32 em C: leitura dos sensores, payload com o horário da leitura e a localização da estação, buffer local com descarte da leitura mais antiga e reenvio via MQTT, além da documentação da montagem e dos testes com falhas de rede simuladas. Também contribuí com o dashboard com filtros por período e estação, a deduplicação de reenvios, o CRUD de órgãos públicos, as telas por licitação e o relatório de histórico climático. O projeto exigiu autonomia para aprender hardware embarcado, cuidado com a documentação e responsabilidade com decisões que afetavam toda a equipe.",
+    hardSkills: [
+      "C / ESP-IDF",
+      "ESP32",
+      "MQTT",
+      "NestJS",
+      "Next.js",
+      "PostgreSQL",
+      "Prisma",
+      "CI/CD",
+    ],
+    softSkills: [
+      "Autonomia",
+      "Documentação técnica",
+      "Resolução de problemas",
+      "Trabalho em equipe",
+    ],
+    repositoryLinks: [
+      {
+        label: "Repositório",
+        url: "https://github.com/Kernel-Panic-FatecSjc/KP-4DSM-API",
+      },
+    ],
+    images: [{
+      src: "/assets/datalogger4.jpg",
+      alt: "Datalogger ESP32 montado na placa da Tecsus/Fatec com sensor DHT22"
+      },
+      {
+      src: "/assets/datalogger4-lateral.jpg",
+      alt: "Vista lateral do protótipo do datalogger"
+      }],
+    results:
+      "O Data Panic ampliou minha experiência com sistemas distribuídos, IoT e confiabilidade de dados, passando pelo firmware embarcado, pela mensageria MQTT e pela modelagem e governança do banco, e reforçou a importância de documentar decisões e validar cada etapa com evidências.",
+  },
+  {
     name: "TRAVIA - 2024",
     period: "Projeto acadêmico em parceria com professor do ITA",
     context:
